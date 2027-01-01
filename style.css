@@ -1,0 +1,256 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080e19;
+  color: #eaf2ff;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: #0d1726;
+  border-right: 1px solid #1c3048;
+  padding: 28px 17px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.logo {
+  color: #fff;
+  font-size: 25px;
+  margin-bottom: 45px;
+}
+
+.logo span, .blue {
+  color: #12b9ff;
+}
+
+.side-label {
+  color: #71839d;
+  font-size: 11px;
+  margin-bottom: 15px;
+}
+
+.nav {
+  background: transparent;
+  border: 0;
+  color: #9baec6;
+  padding: 15px;
+  text-align: left;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.nav:hover, .nav.active {
+  color: #16c1ff;
+  background: #122b43;
+}
+
+.side-bottom {
+  margin-top: auto;
+  color: #647991;
+  font-size: 12px;
+}
+
+.main {
+  flex: 1;
+  padding: 25px 35px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-bottom: 1px solid #1c3048;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.topbar h3 { font-size: 17px; }
+.topbar small { color: #778ba5; }
+
+#menuBtn {
+  display: none;
+  background: #14283e;
+  color: white;
+  border: 0;
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.online {
+  margin-left: auto;
+  font-size: 11px;
+  color: #26df9b;
+}
+
+.welcome {
+  padding: 40px;
+  border: 1px solid #145077;
+  border-radius: 16px;
+  background: linear-gradient(120deg, #10243b, #10172b);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.welcome h1 {
+  font-size: clamp(25px, 4vw, 40px);
+  margin: 16px 0;
+}
+
+.welcome h1 span { color: #12b9ff; }
+.welcome p { color: #a5b7ce; }
+.welcome-icon {
+  font-size: 90px;
+  color: #15baff;
+}
+
+.section-title {
+  margin: 35px 0 18px;
+  font-size: 13px;
+  color: #9eb3cd;
+  letter-spacing: 2px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #101c2c;
+  border: 1px solid #20364f;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.card small { color: #7c91aa; }
+.card h2 { margin: 17px 0 10px; font-size: 19px; }
+.card p, .muted { color: #91a6bf; line-height: 1.7; }
+.green { color: #26df9b; }
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.quick {
+  background: #101c2c;
+  color: #13baff;
+  border: 1px solid #203c57;
+  padding: 24px 10px;
+  border-radius: 12px;
+  font-size: 17px;
+  cursor: pointer;
+  line-height: 2;
+}
+
+.quick:hover {
+  background: #15314b;
+  border-color: #12b9ff;
+}
+
+.page { display: none; }
+.page.active-page { display: block; }
+.page > h1 { margin-bottom: 12px; }
+
+.toolbox {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+input {
+  width: 100%;
+  background: #0c1726;
+  color: white;
+  border: 1px solid #29415d;
+  border-radius: 8px;
+  padding: 14px;
+  outline: none;
+}
+
+input:focus { border-color: #12b9ff; }
+
+.primary {
+  background: #087dbb;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 13px 20px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.primary:hover { background: #079ee8; }
+
+.result {
+  background: #050b13;
+  color: #36d6a1;
+  border: 1px solid #20364f;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+  min-height: 120px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+footer {
+  margin-top: 55px;
+  padding: 20px 0;
+  border-top: 1px solid #1c3048;
+  color: #70859e;
+  font-size: 12px;
+}
+
+@media(max-width: 950px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media(max-width: 650px) {
+  .sidebar {
+    position: fixed;
+    z-index: 10;
+    left: -260px;
+    top: 0;
+    bottom: 0;
+    transition: .3s;
+  }
+
+  .sidebar.open { left: 0; }
+  .main { padding: 18px 14px; }
+  #menuBtn { display: block; }
+  .welcome { padding: 24px 17px; }
+  .welcome-icon { font-size: 45px; }
+  .cards, .quick-grid, .lesson-grid {
+    grid-template-columns: 1fr;
+  }
+  .toolbox { flex-direction: column; }
+  .online { font-size: 9px; }
+}

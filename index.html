@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXORA IT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+<aside class="sidebar" id="sidebar">
+  <h2 class="logo">NEXORA <span>IT</span></h2>
+  <p class="side-label">MAIN MENU</p>
+
+  <button class="nav active" data-page="dashboard">Dashboard</button>
+  <button class="nav" data-page="network">Network Tools</button>
+  <button class="nav" data-page="ip">IP Analyzer</button>
+  <button class="nav" data-page="dns">DNS Lookup</button>
+  <button class="nav" data-page="system">System Info</button>
+  <button class="nav" data-page="security">Security Lab</button>
+  <button class="nav" data-page="academy">IT Academy</button>
+
+  <div class="side-bottom">NEXORA IT v1.0</div>
+</aside>
+
+<main class="main">
+
+<header class="topbar">
+  <button id="menuBtn">☰</button>
+  <div>
+    <h3 id="pageTitle">Dashboard</h3>
+    <small>Advanced IT Management System</small>
+  </div>
+  <span class="online">● SYSTEM ONLINE</span>
+</header>
+
+<section id="dashboard" class="page active-page">
+
+  <div class="welcome">
+    <div>
+      <p class="blue">WELCOME TO NEXORA</p>
+      <h1>Control Your <span>Digital World.</span></h1>
+      <p>Your all-in-one IT and Cybersecurity Toolkit.</p>
+    </div>
+    <div class="welcome-icon">⌘</div>
+  </div>
+
+  <h3 class="section-title">SYSTEM OVERVIEW</h3>
+
+  <div class="cards">
+    <div class="card">
+      <small>PLATFORM</small>
+      <h2 id="osCard">Loading...</h2>
+      <p>Operating System</p>
+    </div>
+
+    <div class="card">
+      <small>ARCHITECTURE</small>
+      <h2 id="archCard">Loading...</h2>
+      <p>CPU Architecture</p>
+    </div>
+
+    <div class="card">
+      <small>NETWORK</small>
+      <h2 id="netCard">Loading...</h2>
+      <p>Network Interfaces</p>
+    </div>
+
+    <div class="card">
+      <small>SERVER</small>
+      <h2 class="green">ONLINE</h2>
+      <p>Local Server</p>
+    </div>
+  </div>
+
+  <h3 class="section-title">QUICK ACCESS</h3>
+
+  <div class="quick-grid">
+    <button class="quick" data-go="network">Network Tools</button>
+    <button class="quick" data-go="ip">IP Analyzer</button>
+    <button class="quick" data-go="dns">DNS Lookup</button>
+    <button class="quick" data-go="security">Security Lab</button>
+  </div>
+
+</section>
+
+<section id="network" class="page">
+  <h1>Network Tools</h1>
+  <p class="muted">Inspect your network interfaces.</p>
+  <button class="primary" id="networkBtn">Scan Network</button>
+  <pre id="networkResult" class="result">Waiting...</pre>
+</section>
+
+<section id="ip" class="page">
+  <h1>IP Analyzer</h1>
+  <p class="muted">Analyze an IP address or domain.</p>
+
+  <div class="toolbox">
+    <input id="ipInput" placeholder="Example: 8.8.8.8">
+    <button class="primary" id="ipBtn">Analyze</button>
+  </div>
+
+  <pre id="ipResult" class="result">Waiting...</pre>
+</section>
+
+<section id="dns" class="page">
+  <h1>DNS Lookup</h1>
+  <p class="muted">Find DNS records.</p>
+
+  <div class="toolbox">
+    <input id="dnsInput" placeholder="Example: google.com">
+    <button class="primary" id="dnsBtn">Lookup</button>
+  </div>
+
+  <pre id="dnsResult" class="result">Waiting...</pre>
+</section>
+
+<section id="system" class="page">
+  <h1>System Information</h1>
+  <p class="muted">Computer system details.</p>
+  <button class="primary" id="systemBtn">Get Information</button>
+  <pre id="systemResult" class="result">Waiting...</pre>
+</section>
+
+<section id="security" class="page">
+  <h1>Cybersecurity Lab</h1>
+  <p class="muted">Safe cybersecurity learning tools.</p>
+
+  <div class="card">
+    <h2>Password Strength Checker</h2>
+    <input id="passwordInput" type="password" placeholder="Enter a test password">
+    <button class="primary" id="passwordBtn">Check Password</button>
+    <pre id="passwordResult" class="result">Waiting...</pre>
+  </div>
+</section>
+
+<section id="academy" class="page">
+  <h1>IT Academy</h1>
+  <p class="muted">Learn technology step by step.</p>
+  <div class="lesson-grid">
+    <div class="card">
+      <h2>01. Networking</h2>
+      <p>IP, IPv4, IPv6, DNS, Router and Switch.</p>
+    </div>
+
+    <div class="card">
+      <h2>02. Cybersecurity</h2>
+      <p>Security fundamentals and protection.</p>
+    </div>
+
+    <div class="card">
+      <h2>03. Python</h2>
+      <p>Learn programming step by step.</p>
+    </div>
+
+    <div class="card">
+      <h2>04. Linux</h2>
+      <p>Learn Linux fundamentals.</p>
+    </div>
+  </div>
+</section>
+
+<footer>NEXORA IT © 2026 | Technology Toolkit</footer>
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
